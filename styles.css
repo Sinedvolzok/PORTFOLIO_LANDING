@@ -168,8 +168,8 @@ spline-viewer {
     left: 40px; /* Adjust spacing from the left edge */
     display: flex;
     align-items: center;
-    width: 76px;
-    height: 24px;
+    width: 84px;
+    height: 30px;
     background-color: #dcdcdc;
     -webkit-mask: url('Logo.svg') no-repeat center / contain;
     mask: url('Logo.svg') no-repeat center / contain;

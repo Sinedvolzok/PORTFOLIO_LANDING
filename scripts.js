@@ -127,4 +127,19 @@
         }, 500);
     });
 
+    // DOWNLOAD PDF
+    document.querySelectorAll('[data-action="download-pdf"]').forEach(pill => {
+        const trigger = pill.querySelector('.pill-trigger');
+
+        trigger.addEventListener('click', () => {
+        const link = document.createElement('a');
+        link.href = "PDF\\PFLO_PDF.pdf";
+        link.download = "PFLO_PDF.pdf";
+    
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        });
+    });
+
 })();
